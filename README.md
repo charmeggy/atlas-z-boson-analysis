@@ -25,4 +25,6 @@ PDG value: 91.19 GeV. All opposite-charge pairs are used, so pairs from the same
 - Study the effect of kinematic cuts
 - Extend the analysis to H → ZZ → 4ℓ
 
+This is a learning project. I used an AI assistant to help me write and improve the code, and to understand the parts that were new to me.
+
 Author: Nedal Bensalah, Physics student, University of Barcelona
